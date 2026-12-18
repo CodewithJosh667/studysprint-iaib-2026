@@ -46,20 +46,13 @@ Students don't fall behind because they lack textbooks—they fall behind becaus
 | Desktop Dashboard | Mobile View (`360px`) |
 | :---: | :---: |
 | ![Desktop Dashboard](Windows%20Final.jpeg) | ![Mobile View](Mobile%20Window.jpeg) |
-*(Add `desktop.png` and `mobile.png` inside a `screenshots/` folder in this repo to render them automatically.)*
+
 
 ---
 
 ## 🎥 2–3 Minute Explanation Video
 
 > **[▶️ Watch the Demo Video (Unlisted YouTube / Google Drive)](YOUR_VIDEO_LINK_HERE)**  
-> *(Replace `YOUR_VIDEO_LINK_HERE` with your uploaded video link before final submission.)*
 
----
 
-## 🛠️ Run Locally in 2 Steps
 
-```bash
-git clone [https://github.com/CodewithJosh667/studysprint-iaib-2026.git](https://github.com/CodewithJosh667/studysprint-iaib-2026.git)
-cd studysprint-iaib-2026
-npm install && npm run dev
