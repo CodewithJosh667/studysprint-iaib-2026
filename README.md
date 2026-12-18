@@ -46,7 +46,7 @@ Students don't fall behind because they lack textbooks—they fall behind becaus
 
 | Desktop Dashboard | Mobile View (`360px`) |
 | :---: | :---: |
-| ![Desktop Dashboard](screenshots/desktop.png) | ![Mobile View](screenshots/mobile.png) |
+| ![Desktop Dashboard](/Mobile Window.jpeg) | ![Mobile View](/Windows Fianl.jpeg) |
 
 *(Add `desktop.png` and `mobile.png` inside a `screenshots/` folder in this repo to render them automatically.)*
 
