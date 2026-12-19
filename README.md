@@ -109,7 +109,69 @@ StudySprint turns consistency into visible progress so studying feels rewarding 
 | **`F6`** | **Interactive Smart Alerts** | Urgency-sorted alert center (**Critical**, **Pace**, **Mistakes**) with a **3-day inactivity alert** (clears when a recent session is logged) and a sign-in-anchored **prorated weekly target gap alert**. |
 
 ---
+<h2>🤖 AI Tools & Tech Stack Used</h2>
+<p>
+  <strong>StudySprint</strong> was built for the <strong>IAIB 2026 Buildathon</strong> with zero login,
+  offline-first browser storage, and full responsiveness down to 360px mobile screens.
+  All AI tools, app builders, and libraries used are transparently disclosed below:
+</p>
 
+<h3>AI Tools & App Builders</h3>
+<ul>
+  <li><strong>Anti Gravity</strong> — AI coding agent &amp; workflow acceleration</li>
+  <li><strong>Google Gemini</strong> — Architecture planning, validation logic, documentation &amp; debugging</li>
+  <li><strong>ChatGPT</strong> — Brainstorming UX copy, edge-case testing ideas &amp; code review</li>
+</ul>
+
+<h3>Core Technologies & Libraries</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Tool / Library</th>
+      <th>Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Frontend</strong></td>
+      <td>HTML5, React, Vite</td>
+      <td>Fast, client-side application structure &amp; bundling</td>
+    </tr>
+    <tr>
+      <td><strong>Styling</strong></td>
+      <td>Tailwind CSS</td>
+      <td>Mobile-first, responsive UI (laptop &amp; 360px phones)</td>
+    </tr>
+    <tr>
+      <td><strong>Charts</strong></td>
+      <td>Recharts</td>
+      <td>Interactive Bar &amp; Doughnut subject analytics</td>
+    </tr>
+    <tr>
+      <td><strong>Icons</strong></td>
+      <td>Lucide React</td>
+      <td>Clean, accessible UI iconography</td>
+    </tr>
+    <tr>
+      <td><strong>Storage</strong></td>
+      <td>Browser <code>localStorage</code></td>
+      <td>Persistent, offline-first study history &amp; weekly goal</td>
+    </tr>
+    <tr>
+      <td><strong>Deployment</strong></td>
+      <td>Vercel</td>
+      <td>Live public hosting with zero login required</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Security & Data Privacy</h3>
+<ul>
+  <li><strong>No backend or database:</strong> All data stays locally inside the user's browser.</li>
+  <li><strong>No API keys or secrets:</strong> This public repository contains zero credentials.</li>
+  <li><strong>Sample data only:</strong> Includes a 1-click <em>"Load Demo Data (Riya's Week)"</em> option with fictional entries.</li>
+</ul>
 
 ---
 
