@@ -110,10 +110,6 @@ StudySprint turns consistency into visible progress so studying feels rewarding 
 
 ---
 
-## 🎥 2–3 Minute Explanation Video
-
-> **[▶️ Watch the Demo Video (Unlisted YouTube / Google Drive)](YOUR_VIDEO_LINK_HERE)**  
-> *(Replace `YOUR_VIDEO_LINK_HERE` with your uploaded video link before final submission.)*
 
 ---
 
